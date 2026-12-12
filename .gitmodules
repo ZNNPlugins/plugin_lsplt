@@ -1,0 +1,3 @@
+[submodule "src/external/lsplt"]
+	path = src/external/lsplt
+	url = https://github.com/LSPosed/LSPlt.git
