@@ -1,0 +1,22 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_lsplt/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_lsplt/releases/download/v0.1.0/libplt_lsplt-arm64-v8a.so"
+    },
+    "armeabi-v7a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_lsplt/releases/download/v0.1.0/libplt_lsplt-armeabi-v7a.so"
+    },
+    "riscv64": {
+      "plt": "https://github.com/ZNNPlugins/plugin_lsplt/releases/download/v0.1.0/libplt_lsplt-riscv64.so"
+    },
+    "x86": {
+      "plt": "https://github.com/ZNNPlugins/plugin_lsplt/releases/download/v0.1.0/libplt_lsplt-x86.so"
+    },
+    "x86_64": {
+      "plt": "https://github.com/ZNNPlugins/plugin_lsplt/releases/download/v0.1.0/libplt_lsplt-x86_64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
